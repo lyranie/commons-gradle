@@ -1,0 +1,5 @@
+.gradle
+.env
+.kotlin
+build
+.idea
